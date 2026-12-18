@@ -1,3 +1,14 @@
+/*
+    We have two methods to solve the collision problem in hash table. 
+    One is the chaining and another linear probing. 
+    So, what exactly the collision means is, let's say if there are ten entries and let's say the key value is given beyond ten. 
+    So we will be Hashing it to the existing keys, and then we will be attaching to the hash table in the form of linked list. 
+    And so let's say the table size is ten, and the key provided is (2,5). Like value of key is two and the data is five for that key.
+    And let's say we have a second node. The value (12, 10). We have since we have only ten elements. The we take 12 % 10, 
+    which is 2, and the value is 10 (not affected). So now this we have already we have a existing element in the index two. 
+    So there we form a linked list. The new node which is being attached is present in the head, and then the linked list grows.
+*/
+
 #include <stdio.h>
 #include <stdlib.h>
 
